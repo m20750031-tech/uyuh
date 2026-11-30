@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ANG لخدمات البرمجة وتطوير المواقع والتطبيقات والحلول الرقمية.">
+  <title>ANG — خدمات البرمجة والتطوير</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#111a3a;--blue:#5b6cf3;--blue-2:#8b5cf6;--cyan:#35b8c7;--ink:#20264a;--muted:#737993;--line:rgba(93,104,180,.16)}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:'Tajawal',Arial,sans-serif;color:var(--ink);background:#090a0d}a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}.navbar{position:fixed;z-index:50;top:0;right:0;left:0;height:82px;display:grid;grid-template-columns:180px 1fr 180px;align-items:center;padding:0 6%;background:#fffffff5;border-bottom:1px solid #e1e5ed;backdrop-filter:blur(14px)}.logo{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:800}.logo-mark{width:39px;height:39px;display:grid;place-items:center;border-radius:10px;background:var(--navy);color:#fff}.nav-links{display:flex;align-items:center;justify-content:center;gap:34px}.nav-links a{position:relative;color:#69738a;font-size:14px;font-weight:700}.nav-links a.active,.nav-links a:hover{color:var(--ink)}.nav-cta{justify-self:end;height:46px;display:flex;align-items:center;gap:14px;padding:0 18px;border-radius:8px;background:var(--navy);color:#fff;font-size:14px;font-weight:700}.menu-button{display:none}.hero{min-height:720px;display:grid;grid-template-columns:47% 53%;align-items:center;padding:82px 6% 48px;overflow:hidden;background:radial-gradient(circle at 85% 45%,rgba(81,105,211,.10),transparent 20%),linear-gradient(135deg,#fbfcfe,#f4f7fd)}.hero-content{max-width:650px}.hero-badge{display:inline-flex;align-items:center;gap:9px;margin-bottom:25px;padding:8px 13px;border:1px solid #dde4f5;border-radius:30px;background:#fff;color:#697898;font-size:13px;font-weight:700}.hero-badge span{width:7px;height:7px;border-radius:50%;background:#5b73dc;box-shadow:0 0 0 4px #5b73dc20}.hero h1{margin:0;font-size:clamp(48px,5vw,74px);line-height:1.08;letter-spacing:-2px}.hero h1 span{color:var(--blue)}.hero-content>p{max-width:590px;margin:24px 0 30px;color:var(--muted);font-size:18px;line-height:1.85}.hero-actions{display:flex;align-items:center;gap:26px}.primary-button{height:52px;display:flex;align-items:center;gap:28px;padding:0 20px;border-radius:8px;background:var(--navy);color:#fff;font-size:15px;font-weight:700}.text-button{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:700}.play{width:38px;height:38px;display:grid;place-items:center;border:1px solid #dfe4ee;border-radius:50%;color:var(--blue);font-size:10px}.hero-trust{display:flex;align-items:center;gap:13px;margin-top:36px}.avatars{display:flex;direction:ltr}.avatars span{width:34px;height:34px;margin-right:-7px;display:grid;place-items:center;border:3px solid #f7f9fc;border-radius:50%;background:#aeb9d1;color:#fff;font-size:12px}.avatars span:nth-child(2){background:#7283aa}.avatars span:nth-child(3){background:#c0a58d}.avatars span:nth-child(4){background:var(--navy)}.hero-trust>div:last-child{display:flex;flex-direction:column}.hero-trust strong{font-size:13px}.hero-trust small{color:#939bad;font-size:11px}
+    .hero-visual{position:relative;height:550px;direction:ltr}.glow{position:absolute;width:520px;height:520px;right:3%;top:4%;border-radius:50%;background:radial-gradient(circle,#5c77e029,transparent 68%)}.dashboard-card{position:absolute;z-index:2;width:590px;height:410px;right:-10px;top:75px;overflow:hidden;border:1px solid #dae0ec;border-radius:16px;background:#fff;box-shadow:0 30px 70px #2b3b7029}.dashboard-top{height:58px;display:flex;align-items:center;justify-content:space-between;padding:0 22px;border-bottom:1px solid #edf0f5}.mini-logo{width:31px;height:31px;display:grid;place-items:center;border-radius:8px;background:var(--navy);color:#fff}.dashboard-dots{display:flex;gap:5px}.dashboard-dots i{width:6px;height:6px;border-radius:50%;background:#ccd3df}.dashboard-body{display:grid;grid-template-columns:64px 1fr;height:calc(100% - 58px)}.dashboard-body aside{display:flex;flex-direction:column;align-items:center;gap:22px;padding-top:29px;border-right:1px solid #edf0f5}.side-dot{width:22px;height:22px;border-radius:7px;border:5px solid #edf1f7}.side-dot.active{border-color:#dbe3ff;background:var(--blue)}.dashboard-main{padding:24px 28px}.metric-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;direction:rtl}.metric{height:76px;display:grid;grid-template-columns:1fr auto;align-content:center;padding:0 14px;border:1px solid #edf0f5;border-radius:9px}.metric small{grid-column:1/3;color:#929bad}.metric strong{font-size:20px}.metric em{color:#4aaf85;font-size:11px;font-style:normal}.chart-card{height:220px;margin-top:14px;border:1px solid #edf0f5;border-radius:9px}.chart-title{height:50px;display:flex;align-items:center;justify-content:space-between;padding:0 14px}.chart{height:165px}.chart svg{width:100%;height:100%}.floating-card{position:absolute;z-index:4;direction:rtl;background:#fff;border:1px solid #edf0f5;box-shadow:0 16px 40px #2b3b7023}.code-card{right:-22px;bottom:18px;width:170px;height:70px;display:flex;align-items:center;gap:10px;padding:0 14px;border-radius:12px}.code-card div{display:flex;flex-direction:column}.code-card small{color:#969fb0;font-size:10px}.rate-card{left:15px;top:35px;width:105px;height:105px;display:grid;place-content:center;text-align:center;border-radius:50%}.rate-card strong{color:var(--blue);font-size:25px}.status-dot{width:10px;height:10px;border-radius:50%;background:#54b98a}
+    .partners{height:120px;display:flex;align-items:center;justify-content:space-between;padding:0 6%;border-block:1px solid #7345b7}.partners p{color:#c31cba;font-size:12px}.partner-list{width:72%;display:flex;justify-content:space-between;direction:ltr}.partner-list span{color:#7d8799;font-size:17px;font-weight:800}.section{padding:100px 6%}.section-heading{display:flex;align-items:end;justify-content:space-between;margin-bottom:46px}.section-heading>p{width:39%;color:var(--muted);font-size:15px;line-height:1.9}.section-kicker{margin:0 0 10px;color:var(--blue);font-size:13px;font-weight:800}.section-heading h2{margin:0;font-size:42px;line-height:1.25}.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.service-card{min-height:310px;padding:32px 30px;border:1px solid var(--line);border-radius:12px;background:#fff}.service-card.featured{background:#f7f9ff}.service-icon{width:56px;height:56px;display:grid;place-items:center;margin-bottom:38px;border-radius:13px;background:#edf1fd;color:var(--blue)}.service-icon svg{width:27px;height:27px;fill:none;stroke:currentColor;stroke-width:1.6}.service-card h3{font-size:21px}.service-card p{min-height:72px;color:var(--muted);line-height:1.75}.service-card a{color:var(--blue);font-size:13px;font-weight:800}.process{background:#17213b;color:#fff}.process-grid{display:grid;grid-template-columns:repeat(3,1fr)}.process-grid article{min-height:220px;padding:25px 35px 20px 20px;border-right:1px solid #ffffff1a}.process-grid h3{margin-bottom:10px}.process-grid p{color:#abb3c7;line-height:1.8}.process-icon{width:46px;height:46px;display:grid;place-items:center;margin-bottom:28px;border:1px solid #ffffff29;border-radius:50%;color:#9dacfa}
+    .projects{background:#84949f}.outline-button{height:46px;display:flex;align-items:center;gap:16px;padding:0 17px;border:1px solid #a4a8b0;border-radius:8px;background:#838f99;font-size:13px;font-weight:700}.project-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.project-card{overflow:hidden;border-radius:12px;background:#fff}.project-image{position:relative;height:330px;overflow:hidden}.project-image img{width:100%;height:100%;display:block;object-fit:cover}.project-info{height:95px;display:flex;align-items:center;justify-content:space-between;padding:0 24px}.project-info p{color:var(--blue);font-size:11px}.project-info h3{margin:0}.project-info>span{width:38px;height:38px;display:grid;place-items:center;border:1px solid #e1e5ed;border-radius:50%}.contact{min-height:430px;display:grid;grid-template-columns:40% 60%;align-items:center;background:var(--navy);color:#fff}.contact-copy h2{font-size:48px;line-height:1.2}.contact-copy>p:last-child{color:#abb3c7}.contact-form{display:grid;gap:12px}
+    .form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.contact-form input,.contact-form select,.contact-form textarea{width:100%;border:1px solid #ea1b1b;border-radius:8px;outline:none;background:#ffffff12;color:#575e70;padding:14px 16px}.contact-form input,.contact-form select{height:50px}.contact-form input::placeholder,.contact-form textarea::placeholder{color:#9fa8bc}.contact-form option{color:var(--ink)}.contact-form button{width:180px;height:50px;border:0;border-radius:8px;background:#fff;color:var(--navy);cursor:pointer;font-weight:800}.section-kicker.light{color:#9facf1}footer{height:110px;display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center;padding:0 6%}.footer-logo+ p{justify-self:center;color:#969faf}.socials{justify-self:end;display:flex;gap:8px}.socials a{width:34px;height:34px;display:grid;place-items:center;border:1px solid #e2e6ed;border-radius:50%}
+    @media(max-width:1100px){.navbar{grid-template-columns:150px 1fr 150px}.nav-links{gap:18px}.dashboard-card{width:500px}.hero h1{font-size:58px}}
+    @media(max-width:850px){.navbar{height:72px;grid-template-columns:1fr auto}.nav-cta{display:none}.menu-button{display:grid;gap:5px;width:42px;height:42px;place-content:center;border:0;border-radius:8px;background:#80848f}.menu-button span{width:20px;height:2px;background:var(--navy)}.nav-links{position:absolute;top:72px;right:4%;left:4%;display:none;flex-direction:column;align-items:stretch;padding:10px;border:1px solid var(--line);border-radius:12px;background:#fff}.nav-links.open{display:flex}.nav-links a{padding:13px}.hero{grid-template-columns:1fr;padding-top:140px}.hero-visual{height:480px;margin-top:20px}.dashboard-card{right:50%;width:590px;transform:translateX(50%)}.partners{height:auto;flex-direction:column;gap:18px;padding-block:24px}.partner-list{width:100%}.section{padding:76px 6%}.services-grid,.process-grid{grid-template-columns:1fr}.process-grid article{border-right:0;border-top:1px solid #ffffff1a}.project-grid,.contact{grid-template-columns:1fr}.contact{gap:35px}}
+    @media(max-width:680px){
+      html{overflow-x:hidden}.glass-style .navbar{width:calc(100% - 24px);right:12px!important;left:12px!important;height:62px;top:8px!important;padding-inline:14px}.navbar .logo{font-size:18px}.navbar .logo-mark{width:36px;height:36px}.menu-button{width:38px;height:38px}.nav-links{width:calc(100% - 24px)!important;right:12px!important;left:12px!important;top:76px!important}.nav-links a{font-size:15px}
+      .hero{min-height:auto;grid-template-columns:1fr;padding:112px 18px 36px!important}.hero-content{width:100%;text-align:right}.hero-badge{font-size:12px;margin-bottom:18px}.hero h1{font-size:40px!important;line-height:1.12;letter-spacing:-1.2px}.hero-content>p{font-size:16px;line-height:1.75;margin:18px 0 24px}.hero-actions{width:100%;align-items:stretch;gap:12px}.primary-button{width:100%;height:50px;justify-content:center}.text-button{justify-content:center}.hero-trust{margin-top:24px}
+      .hero-visual{width:100%;height:360px;margin-top:12px;overflow:hidden}.glow{width:320px;height:320px}.dashboard-card{width:430px!important;height:300px!important;right:50%!important;top:32px!important;transform:translateX(50%) rotate(-1deg)!important}.dashboard-body{grid-template-columns:48px 1fr}.dashboard-main{padding:14px}.metric-row{gap:8px}.metric{height:60px;padding-inline:8px}.metric strong{font-size:16px}.chart-card{height:155px}.chart{height:105px}.code-card{right:4px!important;bottom:0!important}.rate-card{left:4px!important;top:4px!important;width:82px;height:82px}
+      .partners{height:auto;gap:16px;padding:22px 18px!important}.partner-list{width:100%;flex-wrap:wrap;gap:16px}.partner-list span{width:28%;font-size:13px}.section{padding:64px 18px!important}.section-heading{display:flex;align-items:flex-start;flex-direction:column;gap:16px;margin-bottom:30px}.section-heading>p{width:100%;font-size:14px}.section-heading h2{font-size:34px}.services-grid,.process-grid,.project-grid,.contact{grid-template-columns:1fr!important}.service-card{min-height:auto;padding:26px 22px}.service-icon{margin-bottom:22px}.process-grid article{min-height:190px;padding:24px 18px;border-right:0;border-top:1px solid rgba(255,255,255,.12)}
+      .project-image{height:250px}.project-info{height:auto;min-height:86px;padding:16px 18px}.laptop-ui{width:min(330px,90%);height:210px}.outline-button{height:44px}.contact{min-height:auto;gap:24px;padding-top:58px;padding-bottom:58px}.contact-copy h2{font-size:36px}.contact .whatsapp-button{width:100%;max-width:320px}.glass-style footer{height:auto;display:flex;flex-direction:column;gap:16px;padding:28px 18px}.footer-logo,.footer-logo+p,.socials{justify-self:center!important}
+    }
+    @media(max-width:390px){.hero h1{font-size:35px!important}.hero-visual{height:330px}.dashboard-card{width:390px!important}.metric-row{grid-template-columns:1fr}.metric:last-child{display:none}.partner-list span{width:45%}.section-heading h2{font-size:30px}}
+    .vip-theme{--gold:#d7b66a;--silver:#d7d9de;--vip-black:#090a0d;--gold-soft:#b79343} .vip-theme body{background:#090a0d}.vip-theme .navbar{background:rgba(9,10,13,.72)!important;border:1px solid rgba(215,182,106,.32)!important;box-shadow:0 18px 48px rgba(0,0,0,.38),inset 0 1px rgba(255,255,255,.16)!important}.vip-theme .hero{background:radial-gradient(circle at 75% 35%,rgba(215,182,106,.18),transparent 24%),radial-gradient(circle at 20% 75%,rgba(215,217,222,.10),transparent 22%),linear-gradient(135deg,#090a0d,#17181d 65%,#242329)!important}.vip-theme h1,.vip-theme h2,.vip-theme h3{color:#f4f2ea}.vip-theme .hero h1 span{background:linear-gradient(135deg,#fff1a8,#d7b66a 48%,#9e9fab);background-clip:text;-webkit-background-clip:text;color:transparent!important}.vip-theme .hero-content>p,.vip-theme .section-heading>p,.vip-theme .service-card p{color:#bfc2c9}.vip-theme .section-kicker,.vip-theme .project-info p{color:var(--gold)!important}.vip-theme .hero-badge,.vip-theme .dashboard-card,.vip-theme .floating-card,.vip-theme .service-card,.vip-theme .project-card,.vip-theme .outline-button,.vip-theme .nav-links.open{background:rgba(17,18,22,.62)!important;border:1px solid rgba(215,182,106,.22)!important;color:#eee;box-shadow:0 22px 55px rgba(0,0,0,.28),inset 0 1px rgba(255,255,255,.10)!important;backdrop-filter:blur(22px) saturate(125%)}.vip-theme .navbar a{color:#e4e5e8}.vip-theme .logo-mark,.vip-theme .primary-button,.vip-theme .nav-cta{background:linear-gradient(135deg,#edcf82,#a98135)!important;color:#111218!important;border:1px solid #f3dda3!important}.vip-theme .service-card.featured{background:linear-gradient(145deg,rgba(215,182,106,.10),rgba(215,217,222,.06))!important}.vip-theme .service-icon{background:rgba(215,182,106,.12)!important;color:var(--gold)!important;border:1px solid rgba(215,182,106,.22)}.vip-theme .partners,.vip-theme .projects{background:rgba(215,217,222,.035)!important;border-color:rgba(215,182,106,.12)!important}.vip-theme .partners p,.vip-theme .partner-list span{color:#c9ccd3}.vip-theme .process{background:linear-gradient(135deg,rgba(9,10,13,.96),rgba(37,35,32,.88))!important}.vip-theme .process-grid p{color:#bfc2c9}.vip-theme .process-icon{border-color:rgba(215,182,106,.28);color:var(--gold)}.vip-theme .project-info{background:rgba(12,13,16,.72)}.vip-theme .project-info>span{border-color:rgba(215,182,106,.28);color:var(--gold)}.vip-theme .contact{background:linear-gradient(135deg,rgba(9,10,13,.96),rgba(62,55,42,.84))!important;border-block:1px solid rgba(215,182,106,.16)}.vip-theme footer{background:rgba(9,10,13,.82)!important;border-top:1px solid rgba(215,182,106,.16);color:#c8cad0}.vip-theme .socials a{border-color:rgba(215,217,222,.18);color:#d7d9de}.vip-theme .socials a:hover{background:rgba(215,182,106,.13);color:var(--gold);border-color:rgba(215,182,106,.35)}
+  </style>
+</head>
+<body class="glass-style vip-theme">
+  <header class="navbar" id="navbar">
+    <a class="logo" id="secretLogo" href="#" aria-label="الرئيسية">
+      <span class="logo-mark">ANG</span>
+      <span>MOHAMAD</span>
+    </a>
+    <button class="menu-button" id="menuButton" aria-label="فتح القائمة" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav-links" id="navLinks" aria-label="التنقل الرئيسي">
+      <a class="active" href="#home">الرئيسية</a>
+      <a href="#services">خدماتنا</a>
+      <a href="#projects">أعمالنا</a>
+      <a href="#process">آلية العمل</a>
+      <a href="https://wa.me/963983276501" target="_blank" rel="noopener">تواصل معنا</a>
+    </nav>
+
+    <a class="nav-cta" href="https://wa.me/963983276501" target="_blank" rel="noopener">اطلب عرض سعر <span>←</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="hero-badge"><span></span> نصنع التقنية التي تنمي أعمالك</div>
+         <div class="hero-badge"><span></span>أنشاء كافا المواقع</div>
+        <h1>نحوّل أفكارك إلى<br><span >منتجات رقمية استثنائية تجميل والازياء وغيرها</span></h1>
+        <p>نصمم ونطوّر مواقع وتطبيقات عالية الجودة، ونبني حلولاً برمجية تساعدك على النمو والوصول إلى عملائك بذكاء.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="https://wa.me/963983276501" target="_blank" rel="noopener">ابدأ مشروعك <span>←</span></a>
+          <a class="text-button" href="#projects"><span class="play">▶</span> شاهد أعمالنا</a>
+        </div>
+        <div class="hero-trust">
+          <div class="avatars">
+            <span>س</span><span>م</span><span>ع</span><span>+</span>
+          </div>
+          <div><strong>أكثر من 100 عميلًا</strong><small>يثقون بحلولنا الرقمية</small></div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="واجهة مشروع رقمي">
+        <div class="glow"></div>
+        <div class="dashboard-card">
+          <div class="dashboard-top">
+            <div class="mini-logo">ANG</div>
+            <div class="dashboard-dots"><i></i><i></i><i></i></div>
+          </div>
+          <div class="dashboard-body">
+            <aside>
+              <span class="side-dot active"></span><span class="side-dot"></span><span class="side-dot"></span><span class="side-dot"></span>
+            </aside>
+            <div class="dashboard-main">
+              <div class="metric-row">
+                <div class="metric"><small>الإيرادات</small><strong>86.4K</strong><em>+18%</em></div>
+                <div class="metric"><small>الزوار</small><strong>24.8K</strong><em>+12%</em></div>
+              </div>
+              <div class="chart-card">
+                <div class="chart-title"><strong>نمو الأعمال</strong><span>آخر 6 أشهر⌄</span></div>
+                <div class="chart">
+                  <svg viewBox="0 0 420 150" preserveAspectRatio="none" aria-hidden="true">
+                    <defs>
+                      <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#536ee8" stop-opacity=".28"/><stop offset="100%" stop-color="#536ee8" stop-opacity="0"/>
+                      </linearGradient>
+                    </defs>
+                    <path class="area" d="M0 125 C50 118,65 95,105 102 S165 72,205 84 S260 45,300 58 S360 22,420 32 L420 150 L0 150 Z" fill="url(#area)"/>
+                    <path d="M0 125 C50 118,65 95,105 102 S165 72,205 84 S260 45,300 58 S360 22,420 32" fill="none" stroke="#536ee8" stroke-width="4"/>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="floating-card code-card">
+          <span class="status-dot"></span>
+          <div><small>حالة المشروع</small><strong>قيد التطوير</strong></div>
+        </div>
+        <div class="floating-card rate-card">
+          <strong>98%</strong><span>رضا العملاء</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="section-heading">
+        <div><p class="section-kicker">خدماتنا</p><h2>حلول برمجية متكاملة<br>من الفكرة إلى الإطلاق</h2></div>
+        <p>نقدم تجربة رقمية شاملة تجمع بين الإبداع والدقة التقنية، ونساعدك في اتخاذ قرارات مبنية على فهم حقيقي لاحتياجات عملك.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card featured">
+          <div class="service-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 9v11"/></svg></div>
+          <h3>تطوير المواقع</h3>
+          <p>مواقع سريعة وآمنة بتجارب استخدام مميزة، متوافقة مع جميع الأجهزة ومحركات البحث.</p>
+          <a href="#contact">اكتشف المزيد <span>←</span></a>
+        </article>
+        <article class="service-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M10 18h4"/></svg></div>
+          <h3>تطبيقات الجوال</h3>
+          <p>تطبيقات أصلية ومتعددة المنصات تقدم أداءً سلسًا وتصميمًا بديهيًا يجذب المستخدمين.</p>
+          <a href="#contact">اكتشف المزيد <span>←</span></a>
+        </article>
+        <article class="service-card">
+          <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M4 18V8l8-4 8 4v10l-8 4zM4 8l8 4 8-4M12 12v10"/></svg></div>
+          <h3>أنظمة الأعمال</h3>
+          <p>نطوّر أنظمة إدارة ولوحات تحكم مخصصة ترتبط بأدواتك وتسهل سير العمل داخل مؤسستك.</p>
+          <a href="#contact">اكتشف المزيد <span>←</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="process section" id="process">
+      <div class="section-heading compact">
+        <div><p class="section-kicker">آلية العمل</p><h2>من الفكرة إلى النجاح الرقمي</h2></div>
+      </div>
+      <div class="process-grid">
+        <article><span>01</span><div class="process-icon">◎</div><h3>نكتشف ونخطط</h3><p>نفهم أهدافك وجمهورك ونحدد أفضل الحلول التقنية للمشروع.</p></article>
+        <article><span>02</span><div class="process-icon">◇</div><h3>نصمم ونطوّر</h3><p>نحوّل الخطة إلى تجربة مرئية وأداء تقني سريع وآمن.</p></article>
+        <article><span>03</span><div class="process-icon">✓</div><h3>نختبر ونطلق</h3><p>نراجع كل التفاصيل ونطلق المشروع بثقة ونستمر في الدعم.</p></article>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="section-heading">
+        <div><p class="section-kicker">أعمال مختارة</p><h2>مشاريع صنعت فرقًا حقيقيًا</h2></div>
+        <a class="outline-button" href="#contact">شاهد جميع الأعمال <span>←</span></a>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-image project-one"><img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1200&q=85" alt="تطبيق طلبات ذكي للمطاعم" loading="lazy"></div>
+          <div class="project-info"><div><p>تطبيقات الجوال</p><h3>تطبيق طلبات ذكي</h3></div><span>↗</span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-image project-two"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=85" alt="منصة إدارة التجارة والمبيعات" loading="lazy"></div>
+          <div class="project-info"><div><p>أنظمة الأعمال</p><h3>منصة إدارة التجارة</h3></div><span>↗</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="contact-copy">
+        <p class="section-kicker light">لنبدأ مشروعك</p>
+        <h2>لديك فكرة؟<br>لنحوّلها إلى واقع.</h2>
+        <p>تحدث معنا وسنساعدك في اختيار الحل الأنسب لمشروعك.</p>
+      </div>
+      <a class="primary-button whatsapp-button" href="https://wa.me/963983276501" target="_blank" rel="noopener">تواصل عبر واتساب  مع المطور مباشرة <span>←</span></a>
+        <a class="primary-button whatsapp-button" href="https://wa.me/963983276501" target="_blank" rel="noopener">تواصل عبر واتساب  مع فريق العمل  مباشرة <span>←</span></a>
+    </section>
+
+   
+    <a class="logo footer-logo" href="#"><span class="logo-mark">ANG</span><span>ANG</span></a>
+    <p>نصنع حلولاً رقمية تصنع أثرًا.</p>
+    <div class="socials"><a href="#" aria-label="LinkedIn">in</a><a href="#" aria-label="X">𝕏</a><a href="#" aria-label="Instagram">◎</a></div>
+  </footer>
+
+  <script>
+    const menuButton=document.getElementById('menuButton');
+    const navLinks=document.getElementById('navLinks');
+    menuButton.addEventListener('click',()=>{
+      const open=navLinks.classList.toggle('open');
+      menuButton.classList.toggle('open',open);
+      menuButton.setAttribute('aria-expanded',String(open));
+    });
+    document.querySelectorAll('.nav-links a').forEach(link=>link.addEventListener('click',()=>{
+      navLinks.classList.remove('open');
+      menuButton.classList.remove('open');
+      menuButton.setAttribute('aria-expanded','false');
+    }));
+    const sections=document.querySelectorAll('main section[id]');
+    const navItems=document.querySelectorAll('.nav-links a');
+    window.addEventListener('scroll',()=>{
+      let current='home';
+      sections.forEach(section=>{if(window.scrollY>=section.offsetTop-180)current=section.id});
+      navItems.forEach(item=>item.classList.toggle('active',item.getAttribute('href')===`#${current}`));
+    });
+  </script>
+</body>
+</html>
